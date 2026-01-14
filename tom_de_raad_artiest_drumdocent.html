@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tom de Raad – Drummer & Docent</title>
+  <style>
+    :root {
+      --dark-green: #1f2f2a;
+      --olive: #3a4f45;
+      --sand: #e6e1d6;
+      --accent: #b8c4a0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: var(--dark-green);
+      color: var(--sand);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--olive);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--accent);
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 0.5rem;
+    }
+
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .video-box {
+      background-color: var(--olive);
+      padding: 1rem;
+    }
+
+    .video-placeholder {
+      background-color: #000;
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      background-color: var(--olive);
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+    }
+
+    .contact-box {
+      background-color: var(--olive);
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+
+    a.button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.5rem;
+      background-color: var(--accent);
+      color: var(--dark-green);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a.button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tom de Raad</h1>
+  <p>Drummer • Artiest • Docent</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Werk</a>
+    <a href="#lessons">Drumlessen</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Ik ben Tom de Raad, drummer en muzikant met een passie voor groove, sound en muzikale context.
+    Ik beweeg me tussen studio- en livewerk en haal inspiratie uit pop, soul, jazz en hiphop.
+    Mijn spel staat altijd in dienst van de muziek, met oog voor detail en karakter.
+  </p>
+</section>
+
+<section id="work">
+  <h2>Werk – Studio & Live</h2>
+  <p>
+    Hieronder vind je een selectie van mijn werk, zowel live als in de studio.
+    Video’s kunnen hier eenvoudig toegevoegd worden via YouTube of Vimeo embeds.
+  </p>
+
+  <div class="videos">
+    <div class="video-box">
+      <div class="video-placeholder">Video – Studio opname</div>
+    </div>
+    <div class="video-box">
+      <div class="video-placeholder">Video – Live performance</div>
+    </div>
+    <div class="video-box">
+      <div class="video-placeholder">Video – Project / Band</div>
+    </div>
+  </div>
+</section>
+
+<section id="lessons">
+  <h2>Drumlessen</h2>
+  <p>
+    Naast mijn werk als uitvoerend muzikant geef ik drumles aan leerlingen van verschillende niveaus.
+    In mijn lessen staat muzikale ontwikkeling centraal: luisteren, timing, sound en het vinden van
+    je eigen stem op het instrument.
+  </p>
+  <p>
+    De lessen zijn geschikt voor zowel beginners als gevorderde drummers en kunnen worden afgestemd
+    op jouw persoonlijke doelen, zoals bandspel, studio-opnames of techniek.
+  </p>
+  <a class="button" href="#contact">Neem contact op voor drumles</a>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-box">
+    <p>
+      Interesse in samenwerkingen, drumlessen of meer informatie?
+      Neem gerust contact met me op.
+    </p>
+    <p>
+      📧 Email: <strong>jouwemail@voorbeeld.nl</strong><br />
+      📍 Nederland
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Tom de Raad – Drummer & Docent</p>
+</footer>
+
+</body>
+</html>
